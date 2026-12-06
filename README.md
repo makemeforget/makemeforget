@@ -13,7 +13,7 @@
 <!---text-->
 
 <p align="center">  $\color{#d1c8c1}{\text{ivanㅤ owenㅤ ciel}}$ ㅤ<img width= "15" src= "https://64.media.tumblr.com/0018ac2053c69abb00c067f033f75593/c6e913aea8c8a172-a4/s75x75_c1/b4d1215fb13aa3974925e80b5b4ecf5a494599c9.gifv">ㅤ $\color{#d1c8c1}{\text{by name ㅤshe ㅤhe . . .}}$ <p></p>
-<p align="center">  $\color{#d1c8c1}{\text{18+/adultㅤㅤivan and owen selfhood dbls dni}}$ ㅤ<img width= "15" src= "https://64.media.tumblr.com/0018ac2053c69abb00c067f033f75593/c6e913aea8c8a172-a4/s75x75_c1/b4d1215fb13aa3974925e80b5b4ecf5a494599c9.gifv">ㅤ $\color{#d1c8c1}{\text{intp-tㅤㅤ7w8}}$ <p></p>
+<p align="center">  $\color{#d1c8c1}{\text{18+/adultㅤㅤivan and owen selfhood dbls dni}}$ ㅤ<img width= "15" src= "https://64.media.tumblr.com/1b42e2002f25794b461b076f40a301fa/2d51963e4fde9b4a-7b/s75x75_c1/9cc1a21cd6f7f3ad810568d4f95b6c3bc0494958.gifv">ㅤ $\color{#d1c8c1}{\text{intp-tㅤㅤ7w8}}$ <p></p>
 <p align="center">  $\color{#d1c8c1}{\text{for ㅤㅤ more ㅤㅤ click ㅤㅤ theㅤㅤ linksㅤㅤ <3}}$ <p></p>
 
 
