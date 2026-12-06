@@ -7,7 +7,7 @@
 
 <!--pfp-->
 <p align="center">
-<img width= "200" src= "https://imgur.com/ltNJOjx.png">
+<img width= "200" src= "https://imgur.com/Degvs4A.png">
 <p></p>
 
 <!---text-->
