@@ -8,7 +8,7 @@
 
 <!---text-->
 
-<p align="center">  $\color{#d1c8c1}{\text{ivan owen ciel}}$ <p></p> 
+<p align="center">  $\color{#d1c8c1}{\text{ivan owen ciel}}$ <img width= "20" src= "https://64.media.tumblr.com/0018ac2053c69abb00c067f033f75593/c6e913aea8c8a172-a4/s75x75_c1/b4d1215fb13aa3974925e80b5b4ecf5a494599c9.gifv"> $\color{#d1c8c1}{\text{by name she he . . .}}$
 
 
 <!---stamps-->
