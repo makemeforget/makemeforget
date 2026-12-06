@@ -1,16 +1,19 @@
 <!---start.--->
 
+<!---image--->
 <p align="center">
 <img width= "500" src= "https://64.media.tumblr.com/b99d7afecb1a9e2c41c7748e420bb0ad/0d1092b909337e53-c0/s500x750/d088d0ce207a47c2082a47744f9d3e46017ceeb9.pnj">
 <p></p>
 
 
-
+<!---text-->
 
 <p align="center">  $\color{#821b1b}{\text{meow}}$ <p></p>
 
 
-<p align="center"> <img width= "200" src= "https://64.media.tumblr.com/9c9d5d913843fb5b146512bf84da6df8/83dfce780439e2c2-ef/s100x200/ed586e84b2a9a0fa95231f08bf9c21a3f617a83c.pnj"> <img width= "200" src= "https://64.media.tumblr.com/debd212fb794942d1cf29cf2f3bd2ae4/83dfce780439e2c2-b9/s100x200/35fdfba6abc5966dfee0e3f091188fbda80201b7.pnj"> <img width= "200" src= "https://64.media.tumblr.com/e71fe38322329d211359ed1bba7a961f/83dfce780439e2c2-42/s100x200/8fb17c02c6e63659d52772dc424b2e9761e57e17.pnj">
+<!---stamps-->
+<p align="center"> <img width= "30" src= "https://64.media.tumblr.com/9c9d5d913843fb5b146512bf84da6df8/83dfce780439e2c2-ef/s100x200/ed586e84b2a9a0fa95231f08bf9c21a3f617a83c.pnj"> <img width= "30" src= "https://64.media.tumblr.com/debd212fb794942d1cf29cf2f3bd2ae4/83dfce780439e2c2-b9/s100x200/35fdfba6abc5966dfee0e3f091188fbda80201b7.pnj"> <img width= "30" src= "https://64.media.tumblr.com/e71fe38322329d211359ed1bba7a961f/83dfce780439e2c2-42/s100x200/8fb17c02c6e63659d52772dc424b2e9761e57e17.pnj"> <p></p>
+
  
 
 <p align="center">
