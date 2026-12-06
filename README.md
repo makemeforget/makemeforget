@@ -8,7 +8,7 @@
 
 <!---text-->
 
-<p align="center">  $\color{#821b1b}{\text{meow}}$ <p></p>
+<p align="center">  $\color{#d1c8c1}{\text{meow}}$ <p></p>
 
 
 <!---stamps-->
