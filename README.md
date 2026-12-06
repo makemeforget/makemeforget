@@ -7,7 +7,7 @@
 
 
 
-<p align="center"> <mark> $\color{#821b1b}{\text{meow}}$ </mark>
+<p align="center">  $\color{#821b1b}{\text{meow}}$ <p></p>
 
 
 
